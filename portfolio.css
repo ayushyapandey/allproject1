@@ -1,0 +1,60 @@
+.FOOT{
+    text-align: center;
+    background-color: lightgrey;
+
+    }
+
+.BACK{
+    background-image: URL(abstract-black-lines-geometric-background_677411-2748.jpg);
+    background-repeat: no-repeat;
+    background-size: 1600PX;
+}
+.TOP{
+    background-color: lightgray;
+   margin-right: 50px;
+ 
+PADDING:20PX; 
+
+
+}
+a:link, a:visited, a:hover, a:active {
+    text-decoration: none;
+    color: black;
+
+  }
+  
+
+
+  .FOOT{
+    text-align: center;
+    background-color: lightgrey;
+
+    }
+
+.BACK{
+    background-image: URL(abstract-black-lines-geometric-background_677411-2748.jpg);
+    background-repeat: no-repeat;
+    background-size: 1600PX;
+}
+.TOP{
+    background-color: lightgray;
+   margin-right: 50px;
+ 
+PADDING:20PX; 
+
+
+}
+a:link, a:visited, a:hover, a:active {
+    text-decoration: none;
+    color: black;
+
+  }
+  .NAVBAR{
+    max-width: 110PX;
+    MARGIN:0 AUTO;
+    DISPLAY:FLEX;
+    PADDING:1REM 2REM;
+    justify-content: space-between;
+    align-items: CENTER;
+
+  }
